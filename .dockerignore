@@ -38,7 +38,7 @@ ENV/
 .DS_Store
 
 # Version control
-.git/
+
 .gitignore
 
 # Documentation
